@@ -1,0 +1,59 @@
+# depslib dependency file v1.0
+1797939812 source:c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\fichier.c
+	<errno.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fichier.h"
+
+1797939812 c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\fichier.h
+	"vente.h"
+
+1797939812 c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\vente.h
+	"produit.h"
+
+1797944985 c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\produit.h
+	<stddef.h>
+
+1797943569 source:c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\main.c
+	<stdio.h>
+	"fichier.h"
+	"stock.h"
+
+1797939812 c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\stock.h
+	"vente.h"
+
+1797945020 source:c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\produit.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"produit.h"
+
+1797939812 source:c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\stock.c
+	<stdio.h>
+	"stock.h"
+
+1797939812 source:c:\users\dawis\onedrive\bureau\projet c\version_finale_stock_manager\gestion_stock\vente.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"vente.h"
+
+1797941963 source:c:\users\dawis\onedrive\bureau\projet c\stockmanager\main.c
+	<stdio.h>
+	"fichier.h"
+	"stock.h"
+
+1797939812 c:\users\dawis\onedrive\bureau\projet c\stockmanager\fichier.h
+	"vente.h"
+
+1797939812 c:\users\dawis\onedrive\bureau\projet c\stockmanager\vente.h
+	"produit.h"
+
+1797939812 c:\users\dawis\onedrive\bureau\projet c\stockmanager\produit.h
+	<stddef.h>
+
+1797939812 c:\users\dawis\onedrive\bureau\projet c\stockmanager\stock.h
+	"vente.h"
+
